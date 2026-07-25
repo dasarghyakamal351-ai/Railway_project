@@ -1,0 +1,8 @@
+TrainID,TrainName,ArrivalTime,DepartureTime,PreferredPlatform
+T101,Howrah Express,09:00,09:20,1
+T102,Rajdhani Express,09:05,09:30,1
+T103,Duronto Express,09:10,09:25,2
+T104,Shatabdi Express,09:15,09:45,1
+T105,Jan Shatabdi,09:20,09:40,3
+T106,Garib Rath,09:35,10:00,2
+T107,Kolkata Mail,09:50,10:15,1

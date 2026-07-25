@@ -1,0 +1,13 @@
+TrainID,TrainName,ArrivalTime,DepartureTime,PreferredPlatform
+T201,Coromandel Express,08:00,08:30,1
+T202,Chennai Mail,08:05,08:20,2
+T203,Gitanjali Express,08:10,08:45,1
+T204,Poorva Express,08:15,08:35,3
+T205,Amritsar Mail,08:20,08:50,2
+T206,Punjab Mail,08:25,09:00,1
+T207,Sealdah Express,08:40,09:10,3
+T208,Darjeeling Mail,08:45,09:05,2
+T209,Kanchenjunga Express,09:00,09:30,1
+T210,Guwahati Express,09:10,09:40,3
+T211,Jodhpur Express,09:15,09:35,2
+T212,Puri Express,09:20,09:50,1
